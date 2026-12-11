@@ -2,7 +2,8 @@
 
 A live football screen for a 3D-printed Emirates Stadium model. A cheap ESP32 "CYD" board sits in the pitch and shows a clock, Arsenal's next match, the Premier League table, top scorers and recent results, and switches to a match-day countdown and live score when Arsenal play.
 
-📦 **3D model:** [MakerWorld link coming soon]
+📦 **3D model:** [[MakerWorld link]]
+https://makerworld.com/en/models/3794206-emirates-stadium-smart-display-esp32-cyd#profileId-4373299
 
 ## Features
 
