@@ -1,0 +1,8 @@
+# your WiFi password and API token - never upload
+secrets.h
+**/secrets.h
+
+# build / editor files
+build/
+.vscode/
+*.bin
